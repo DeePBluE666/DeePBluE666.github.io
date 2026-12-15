@@ -20,7 +20,7 @@ My research focuses on Knowledge Computing and Information Processing, with part
 ------
 
 * **Benchmarking Chinese Database Question Answering from Source Discovery to Final Answers**  
-***Bo Li***, *Mingda Wang, Wei Ye, and Shikun Zhang.* ***arxiv 2026.12*** [[paper]](https://arxiv.org/pdf/2612.17886)[[code]](https://github.com/WisdomShell/CDBFlow)[[dataset]](https://huggingface.co/collections/WisdomShell/cdbflow)
+***Bo Li***, *Mingda Wang, Shikun Zhang, and Wei Ye.* ***arxiv 2026.12*** [[paper]](https://arxiv.org/pdf/2612.17886)[[code]](https://github.com/WisdomShell/CDBFlow)[[dataset]](https://huggingface.co/collections/WisdomShell/cdbflow)
 * **Evaluating ChatGPT’s Information Extraction Capabilities: An Assessment of Performance, Explainability, Calibration, and Faithfulness**  
 ***Bo Li***, *Gexiang Fang, Yang Yang, Quansen Wang, Wei Ye, Wen Zhao, and Shikun Zhang.* ***arxiv 2023.4*** [[paper]](https://arxiv.org/abs/2304.11633)[[code]](https://github.com/pkuserc/ChatGPT_for_IE)![](https://img.shields.io/github/stars/pkuserc/ChatGPT_for_IE.svg)
 
